@@ -103,8 +103,8 @@ public class MainActivity extends Activity {
         root.addView(sw, new LinearLayout.LayoutParams(-1, -2));
 
         step(root, 0, "Allow Bluetooth", "Lets the app notice when your car connects.", "Allow");
-        step(root, 1, "Pick your car", "Choose the Accord from your paired devices.", "Choose car");
-        step(root, 2, "Keep it awake", "Stops Samsung from putting the app to sleep.", "Allow");
+        step(root, 1, "Pick your car", "Choose your car from your paired devices.", "Choose car");
+        step(root, 2, "Keep it awake", "Stops your phone from putting the app to sleep.", "Allow");
 
         LinearLayout c = card(root);
         text(c, "Test it right here", 17, INK, true);

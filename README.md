@@ -4,7 +4,7 @@ A small Android app that stops your phone from playing music or podcasts by itse
 
 When the car you picked connects over Bluetooth, or Android Auto starts soon after, Car Quiet pauses anything that plays for the next 20 seconds. After that, playback works normally.
 
-> **Status: early.** Confirmed working by its owner on a Samsung Galaxy S24 with a 2024 Honda Accord. Other phones and cars are untested, so reports are welcome. It was written with AI (Claude).
+> **Status: early.** Confirmed working by its owner on one Android phone and one car. Others are untested, so reports are welcome. It was written with AI (Claude).
 
 ## Privacy
 

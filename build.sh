@@ -6,7 +6,7 @@ javac -nowarn --release 8 -cp $J -d out/c src/app/carquiet/*.java
 javac -d out/t src/app/carquiet/GuardLogic.java test/T.java; java -cp out/t app.carquiet.T
 dalvik-exchange --dex --min-sdk-version=26 --output=out/classes.dex out/c
 aapt2 compile --dir res -o out/res.zip
-aapt2 link -o out/u.apk -I $J --manifest AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 33 --version-code 2 --version-name 2.0 out/res.zip
+aapt2 link -o out/u.apk -I $J --manifest AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 33 --version-code 3 --version-name 2.1 out/res.zip
 (cd out && aapt add u.apk classes.dex)
 zipalign -f -p 4 out/u.apk out/a.apk
 [ -f key.jks ] || keytool -genkeypair -keystore key.jks -storepass carquiet -keypass carquiet -alias k -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Car Quiet"
